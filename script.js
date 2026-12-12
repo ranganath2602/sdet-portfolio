@@ -31,7 +31,7 @@
   /* ---------- Active link highlight via IntersectionObserver ---------- */
   const sections = document.querySelectorAll('main section[id]');
   const navLinks = new Map();
-  document.querySelectorAll('.nav__links a').forEach((a) => {
+  document.querySelectorAll('.nav__links a[href^="#"]').forEach((a) => {
     navLinks.set(a.getAttribute('href').slice(1), a);
   });
 
