@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Ranganath L — SDET / QA Automation Engineer</title>
-  <meta name="description" content="Ranganath L — SDET with 3 years in manual and automation testing of backend and API-driven systems. Playwright, Cypress, Postman, BDD/Cucumber, TypeScript, Python." />
+  <meta name="description" content="Ranganath L — SDET with 3+ years in manual and automation testing of backend and API-driven systems. Playwright, Cypress, Mocha, Postman, BDD/Cucumber, TypeScript, Python." />
   <meta name="author" content="Ranganath L" />
 
   <!-- Open Graph -->
@@ -61,7 +61,7 @@
           <a href="#contact" class="btn btn--ghost">Get in touch</a>
         </div>
         <ul class="hero__meta">
-          <li><span>3</span> yrs experience</li>
+          <li><span>3+</span> yrs experience</li>
           <li><span>390+</span> test cases designed</li>
           <li><span>4×</span> Severity-1 defects found</li>
         </ul>
@@ -84,17 +84,17 @@
       <h2 class="section__title"><span class="section__hash">#</span> about</h2>
       <div class="about">
         <p>
-          I'm an <strong>SDET</strong> with 3 years of experience, currently working through
+          I'm an <strong>SDET</strong> with 3+ years of experience, working through
           <strong>Sun Technologies</strong> on a <strong>2K Games</strong> engagement — testing
-          in-game commerce, live-ops, and API-gateway systems.
+          in-game commerce, live-ops, and API-gateway backend systems.
         </p>
         <p>
-          My scope is <strong>backend testing</strong>: I move fluidly between exploratory and manual QA
-          and building automated suites. I treat API specs as the source of truth, reproduce behavior
-          against running services, and codify it into deterministic BDD scenarios. Along the way I've
-          surfaced high-severity defects — a cross-workflow authorization gap, silent failures that
-          masked failed batches — that only turned up because I validated against the backend rather
-          than trusting the surface.
+          My scope is <strong>backend testing</strong>: I move fluidly between deep exploratory/manual QA
+          and building maintainable API &amp; BDD automation suites. I treat OpenAPI specs as the source
+          of truth, verify real behavior via curl, source inspection, and live services, and codify contracts
+          into deterministic regression tests. Along the way I've surfaced high-severity defects — a
+          cross-workflow authorization bypass, silent exit-code-0 batch failures, and spec gaps — because
+          I validate directly at the backend layer rather than trusting the surface.
         </p>
         <p class="about__loc">
           <span class="prompt">➜</span> Bengaluru, Karnataka, India
@@ -109,7 +109,7 @@
         <div class="skills__group">
           <h3>Languages</h3>
           <ul class="tags">
-            <li>JavaScript</li><li>TypeScript</li><li>Python</li>
+            <li>JavaScript</li><li>TypeScript</li><li>Python</li><li>SQL (basic)</li>
           </ul>
         </div>
         <div class="skills__group">
@@ -121,13 +121,13 @@
         <div class="skills__group">
           <h3>API &amp; Backend</h3>
           <ul class="tags">
-            <li>Postman / Newman</li><li>REST</li><li>curl</li><li>Integration testing</li><li>JSON Schema validation</li>
+            <li>Postman / Newman</li><li>REST</li><li>curl</li><li>OpenAPI / Swagger</li><li>JSON Schema validation</li><li>Integration testing</li>
           </ul>
         </div>
         <div class="skills__group">
           <h3>CI/CD &amp; Tools</h3>
           <ul class="tags">
-            <li>GitHub Actions</li><li>JIRA</li><li>TestRail</li><li>Git</li><li>Bash</li>
+            <li>GitHub Actions</li><li>Docker</li><li>JIRA</li><li>TestRail</li><li>Git</li><li>Bash</li><li>JMeter (Basic)</li>
           </ul>
         </div>
         <div class="skills__group">
@@ -157,9 +157,10 @@
             <span class="timeline__date">Jun 2026 — Present</span>
           </div>
           <ul>
-            <li>Build and maintain API test automation for a promotions and campaign-management platform (Cypress + Cucumber, TypeScript) — taking tickets from acceptance criteria to automated, live-validated regression coverage.</li>
-            <li>Treat API specifications as the source of truth: reproduce behavior against running services (Postman, curl, Node) and codify it into repeatable BDD scenarios; validate end-to-end integrations across services.</li>
-            <li>Improved CI/CD reliability by root-causing CI-only failures and redesigning scenarios to run deterministically — cutting flaky and false failures.</li>
+            <li>Automated API regression testing across 3 backend microservices (promotions, campaign management, bulk processing) with Cypress, Cucumber (BDD), and TypeScript — delivering 100+ automated scenarios (14 merged PRs) from acceptance criteria.</li>
+            <li>Rebuilt an unfinished bulk-processing test suite into a stable daily CI regression suite: fixed 12 failing scenarios, cleared TypeScript errors (13 → 0), pruned 20 unused steps/dead files, repaired a broken JUnit reporter config, and grew passing coverage from 114 to 133 tests (+17%).</li>
+            <li>Built reusable GitHub Actions workflows (PR checks, parallel execution, daily dev &amp; staging runs), fixed manual runs silently testing master, eliminated timezone-flaky date assertions, and verified TestRail (trcli) multi-suite reuse live before rollout.</li>
+            <li>Validated cross-system E2E flows (campaign setup → promo bulk CSV export/import), isolated a 22→27 column CSV contract regression from an eventual-consistency flake, caught spec-vs-implementation gaps (leading PM to update acceptance criteria), and added security tests for untrusted asset origins and tampered/expired S3 upload links.</li>
           </ul>
         </li>
 
@@ -169,10 +170,10 @@
             <span class="timeline__date">Mar 2026 — Jun 2026</span>
           </div>
           <ul>
-            <li>Designed and executed 390+ test cases across backend feature epics — boosters, grant/deduct multipliers, bulk operations, and an automated first-party clawback (refund/chargeback) system — mapped to acceptance criteria for full traceability.</li>
-            <li>Performed QA end-to-end for a chargeback-driven auto-revoke feature across four backend microservices, from test-data setup through event processing to entitlement revocation and audit verification.</li>
-            <li>Reported multiple Severity-1 defects, and applied root-cause analysis to separate real defects from test-data issues — preventing false bug reports.</li>
-            <li>Built API test collections with Postman/Newman and reusable Python scripts; reduced manual test-logging effort by ~90% via a semi-automated pipeline.</li>
+            <li>Designed and executed 390+ test cases across 4 backend feature epics — boosters, grant/deduct multipliers, a 16-workflow bulk operations CLI, and an automated first-party clawback system — mapped to acceptance criteria for full traceability.</li>
+            <li>Owned QA end-to-end for a chargeback-driven auto-revoke feature across four backend microservices (76 DEV scenarios passed, 0 failures), reading Java/Spring service code to verify scope and contracts, issuing a conditional QA sign-off, and avoiding false bug reports.</li>
+            <li>Reported 15 backend defects (4× Severity-1), including dropping to curl to prove a cross-workflow authorization bypass across 5 endpoints and uncovering an all-fail exit-code-0 bug class across 4 workflows that could mask failed CI/CD batches.</li>
+            <li>Built a canonical 2,350-line (~46-request) Postman/Newman collection and ~250 LOC stdlib-only Python API harnesses; reduced manual TestRail logging effort by ~90% via a semi-automated spreadsheet-to-XML pipeline.</li>
           </ul>
         </li>
 
@@ -182,9 +183,9 @@
             <span class="timeline__date">Oct 2023 — Mar 2026</span>
           </div>
           <ul>
-            <li>Owned and maintained end-to-end API automation suites; migrated the framework from Cypress/Cucumber (TypeScript) to Mocha/Chai (JavaScript) and modernized it to ES Modules.</li>
-            <li>Developed integration and API tests covering authentication, rate-limiting, and service-resiliency (circuit-breaker) scenarios.</li>
-            <li>Eliminated flaky tests and set up multi-environment (dev/staging/prod) execution integrated into CI/CD (GitHub Actions).</li>
+            <li>Single-handedly owned and maintained the E2E API integration suite — migrating legacy Cypress/Cucumber (TypeScript) tests to Mocha/Chai (JavaScript), modernizing CommonJS to ES Modules, and growing coverage to 172 automated tests across 11 suites.</li>
+            <li>Built concurrency tests (Promise.all) for rate-limiting (429) and circuit-breaker trip/recovery, plus a custom HS256 JWT utility and dual auth strategies (live SSO + forged tokens) to validate routing, header sanitization, and firewall rules.</li>
+            <li>Eliminated flaky tests in the service discovery suite, built a multi-environment runner (dev/staging/prod/local, 30+ npm scripts) in GitHub Actions, set up a local developer test environment, and authored QA onboarding guidelines for vertical services.</li>
           </ul>
         </li>
       </ol>
@@ -205,12 +206,12 @@
           </div>
           <h3 class="project__name">Trello UI &amp; API Automation</h3>
           <p class="project__desc">
-            End-to-end BDD suite covering Trello UI and REST API flows. TOTP-based 2FA login with
-            reusable stored auth state, tag-driven API-vs-UI runs, headed/headless execution, and
-            GitHub Actions CI.
+            End-to-end BDD suite using Page Object Model (POM) covering Trello UI and REST API flows.
+            TOTP-based 2FA login with reusable stored auth state, tag-driven API-vs-UI runs,
+            Docker containerization for consistent local/CI execution, and GitHub Actions CI.
           </p>
           <ul class="tags tags--sm">
-            <li>Playwright</li><li>Cucumber</li><li>TypeScript</li><li>otplib (2FA)</li><li>GitHub Actions</li>
+            <li>Playwright</li><li>Cucumber</li><li>TypeScript</li><li>Docker</li><li>otplib (2FA)</li><li>GitHub Actions</li>
           </ul>
         </article>
 

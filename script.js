@@ -81,13 +81,13 @@
     { cmd: 'whoami' },
     { out: '<span class="ok">Ranganath L</span> — SDET · API &amp; Automation Testing' },
     { cmd: 'cat stack.txt' },
-    { out: 'Playwright · Cypress · Postman · <span class="accent">BDD/Cucumber</span>' },
+    { out: 'Playwright · Cypress · Mocha · Postman · <span class="accent">BDD/Cucumber</span>' },
     { out: 'TypeScript · JavaScript · Python' },
     { cmd: 'npm run test' },
-    { out: '<span class="ok">✓</span> 390+ test cases designed &amp; executed' },
-    { out: '<span class="ok">✓</span> 4× Severity-1 defects found &amp; resolved' },
-    { out: '<span class="ok">✓</span> flaky tests eliminated across suites' },
-    { out: '<span class="term-bar">▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░</span> 92% coverage' },
+    { out: '<span class="ok">✓</span> 390+ backend &amp; API test cases designed' },
+    { out: '<span class="ok">✓</span> 172 gateway + 133 bulk BDD tests passing' },
+    { out: '<span class="ok">✓</span> 4× Severity-1 defects isolated &amp; reported' },
+    { out: '<span class="ok">✓</span> CI flakes, TS errors (13→0) &amp; silent bugs fixed' },
     { out: '<span class="ok">All suites passing.</span> Ready to interview.' },
   ];
 
