@@ -386,7 +386,7 @@ body {
 
 /* ---------- Contact ---------- */
 .contact__lead { color: var(--text-2); font-size: 1.1rem; margin-bottom: 28px; max-width: 50ch; }
-.contact__links { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 14px; }
+.contact__links { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap: 14px; }
 .contact__link {
   display: flex;
   flex-direction: column;
