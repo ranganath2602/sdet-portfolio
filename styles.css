@@ -74,7 +74,7 @@ body {
 /* ---------- Layout ---------- */
 .container { width: 100%; max-width: var(--maxw); margin: 0 auto; padding: 0 clamp(20px, 5vw, 40px); }
 
-.section { padding: clamp(60px, 9vw, 110px) 0 0; }
+.section { padding-top: clamp(60px, 9vw, 110px); }
 .section:last-of-type { padding-bottom: 40px; }
 
 .muted { color: var(--muted); }
@@ -386,7 +386,7 @@ body {
 
 /* ---------- Contact ---------- */
 .contact__lead { color: var(--text-2); font-size: 1.1rem; margin-bottom: 28px; max-width: 50ch; }
-.contact__links { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap: 14px; }
+.contact__links { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(360px, 100%), 1fr)); gap: 14px; }
 .contact__link {
   display: flex;
   flex-direction: column;
@@ -400,7 +400,7 @@ body {
 }
 .contact__link:hover { border-color: var(--cyan); transform: translateY(-3px); background: var(--surface-2); }
 .contact__key { font-family: var(--font-mono); font-size: 0.75rem; color: var(--cyan); text-transform: uppercase; letter-spacing: 1px; }
-.contact__val { color: var(--text); font-size: 1rem; word-break: break-all; }
+.contact__val { color: var(--text); font-size: 1rem; overflow-wrap: anywhere; }
 
 /* ---------- Footer ---------- */
 .footer { padding: 50px 0 40px; border-top: 1px solid var(--border); margin-top: 60px; text-align: center; }

@@ -51,11 +51,11 @@
 
   /* ---------- Reveal on scroll ---------- */
   const revealEls = document.querySelectorAll(
-    '.section__title, .about, .skills__group, .timeline__item, .project, .contact__link, .hero__intro'
+    '.section__title, .about, .skills__group, .timeline__item, .project, .hero__intro'
   );
   revealEls.forEach((el) => el.classList.add('reveal'));
 
-  if (prefersReduced) {
+  if (prefersReduced || !('IntersectionObserver' in window)) {
     revealEls.forEach((el) => el.classList.add('visible'));
   } else {
     const revealObs = new IntersectionObserver(
@@ -67,7 +67,7 @@
           }
         });
       },
-      { threshold: 0.12 }
+      { threshold: 0.02 }
     );
     revealEls.forEach((el) => revealObs.observe(el));
   }
