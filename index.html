@@ -158,10 +158,10 @@
             <span class="timeline__date">Jun 2026 - Present</span>
           </div>
           <ul>
-            <li>Automated API regression testing across 3 backend microservices (promotions, campaign management, bulk processing) with Cypress, Cucumber (BDD), and TypeScript, delivering 100+ automated scenarios directly from acceptance criteria.</li>
-            <li>Rebuilt an unfinished bulk-processing test suite into a stable daily CI regression suite: fixed broken schema assertions, resolved all TypeScript compile errors, pruned dead steps, repaired a silent JUnit reporter config, and grew passing coverage from 114 to 133 tests.</li>
-            <li>Built reusable GitHub Actions workflows (PR checks, parallel execution, daily dev &amp; staging runs), fixed manual runs silently testing master, eliminated timezone-flaky date assertions, and verified TestRail (trcli) multi-suite reuse live before rollout.</li>
-            <li>Validated cross-system E2E flows from campaign setup to bulk CSV export/import, isolated a CSV import contract regression from an eventual-consistency flake, caught spec-vs-implementation gaps (leading PM to update acceptance criteria), and added security tests for untrusted asset origins and tampered or expired S3 upload links.</li>
+            <li>Automated API regression testing across 3 backend microservices (promotions, campaign management, and bulk processing) using Cypress, Cucumber (BDD), and TypeScript, delivering 100+ scenarios mapped to acceptance criteria.</li>
+            <li>Stabilized and rebuilt an existing bulk-processing test suite into a daily CI regression suite, resolving failing schema checks, TypeScript errors, and a broken test reporter while expanding test coverage.</li>
+            <li>Set up GitHub Actions CI/CD pipelines with pull request checks, scheduled dev and staging runs, parallel execution, and TestRail reporting, while addressing recurring causes of flaky or timezone-sensitive failures.</li>
+            <li>Validated cross-service workflows end to end (bulk CSV import/export, filtering, sorting, and security checks such as untrusted asset URLs and expired upload links), collaborating with product and engineering to align API specs with expected behavior.</li>
           </ul>
         </li>
 
@@ -171,10 +171,10 @@
             <span class="timeline__date">Mar 2026 - Jun 2026</span>
           </div>
           <ul>
-            <li>Designed and executed 390+ test cases across 4 backend feature epics (boosters, grant/deduct multipliers, bulk operations CLI, and automated first-party clawback), mapped to acceptance criteria for full traceability.</li>
-            <li>Owned QA end-to-end for a chargeback-driven auto-revoke feature across four backend microservices, reading Java/Spring service code to verify scope and contracts, issuing a conditional QA sign-off, and avoiding false bug reports.</li>
-            <li>Reported multiple backend defects (including 4× Severity-1), dropping to curl to prove a cross-workflow authorization bypass across all API endpoints and uncovering an all-fail exit-code-0 bug class across multiple workflows that could mask failed CI/CD batches.</li>
-            <li>Built reusable Postman/Newman collections and zero-dependency Python API test harnesses, and reduced manual TestRail logging effort by ~90% via a semi-automated spreadsheet-to-XML pipeline.</li>
+            <li>Designed and executed 390+ test cases across multiple backend feature epics (boosters, grant/deduct multipliers, bulk operations, and automated first-party clawback), mapped to acceptance criteria for traceability.</li>
+            <li>Validated a chargeback-driven auto-revoke workflow end to end across four backend microservices, from test-data setup and event processing through entitlement revocation and audit verification.</li>
+            <li>Investigated and filed backend defects in JIRA, including cross-workflow authorization gaps and silent batch-failure handling, verifying root causes and ruling out test-data issues before reporting.</li>
+            <li>Built reusable Postman/Newman collections and Python helper scripts for repeatable API validation, and streamlined TestRail case management and result logging by ~90% with a semi-automated import workflow.</li>
           </ul>
         </li>
 
@@ -184,9 +184,9 @@
             <span class="timeline__date">Oct 2023 - Mar 2026</span>
           </div>
           <ul>
-            <li>Single-handedly owned and maintained the E2E API integration suite, migrating legacy Cypress/Cucumber (TypeScript) tests to Mocha/Chai (JavaScript), modernizing CommonJS to ES Modules, and growing coverage to 172 automated tests across 11 suites.</li>
-            <li>Built concurrency tests (Promise.all) for rate-limiting (429) and circuit-breaker trip/recovery, plus a custom HS256 JWT utility and dual auth strategies (live SSO + forged tokens) to validate routing, header sanitization, and firewall rules.</li>
-            <li>Eliminated flaky tests in the service discovery suite, built a multi-environment execution setup (dev/staging/prod/local) integrated with GitHub Actions, created a local developer test setup, and authored QA onboarding guidelines for vertical services.</li>
+            <li>Maintained and expanded the API Gateway integration suite, migrating legacy Cypress tests to Mocha and Chai (JavaScript) and growing coverage to 172 automated tests across 11 suites.</li>
+            <li>Added rate-limiting, circuit-breaker, and security tests (JWT and SSO authentication, header sanitization, and firewall rules) to verify traffic handling and recovery under load or infrastructure changes.</li>
+            <li>Stabilized flaky service-discovery tests, configured multi-environment runs (dev, staging, prod, and local) in GitHub Actions, set up a local test environment for developers, and documented QA onboarding guidelines.</li>
           </ul>
         </li>
       </ol>
