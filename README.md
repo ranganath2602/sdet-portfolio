@@ -57,11 +57,11 @@ In Netlify: **Site settings → Domain management** to add a custom domain, or r
 
 ## Editing content
 
-All text lives in `index.html`. To add a "Download Resume" button, drop a `resume.pdf` into this
-folder and add a link (e.g. in the hero `.hero__cta`):
+All text lives in `index.html`. To update the downloadable resume, replace `Ranganath_L_SDET.pdf` in this
+folder (linked in the navbar and `.hero__cta`):
 
 ```html
-<a href="resume.pdf" class="btn btn--ghost" download>Resume ↓</a>
+<a href="Ranganath_L_SDET.pdf" class="btn btn--ghost" download="Ranganath_L_SDET.pdf">Resume ↓</a>
 ```
 
 ## Notes
